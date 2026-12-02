@@ -652,8 +652,31 @@ $('recStop').onclick = () => { if (rec && rec.state!=='inactive') rec.stop(); };
   <h2>How it works</h2>
   <p style="margin-bottom:14px">Sound &amp; Mic Test checks your audio setup in the browser. Test left and right channels, play tones, a 20 Hz to 20 kHz sweep, pink noise and a phase test on your speakers or headphones. Then test any microphone (studio, headset or earbud) with a live level meter, noise floor, clipping check, waveform, spectrum, and a 10-second recording you can play back.</p>
   <ol><li>Pick what kind of mic you’re testing.</li><li>Use the speaker test to check left, right and the full frequency range. Start with low volume.</li><li>Press Start mic test, allow microphone access and speak normally.</li><li>Record 10 seconds and play it back to hear what others hear.</li></ol>
-  <h2>Questions</h2>
-  <details><summary>Is my audio recorded or uploaded?</summary><p>No. Everything runs locally in your browser and no audio leaves your computer.</p></details><details><summary>Why can’t I choose my output device?</summary><p>Choosing the output device needs Chrome or Edge. Other browsers use the system default.</p></details><details><summary>The mic shows no level. What now?</summary><p>Allow microphone access, check the right input is selected, and make sure no other app is using the mic.</p></details>
+  <!--more--><div class="ui-more"><style>.ui-more p{margin:0 0 12px}.ui-more ul{margin:0 0 24px;padding-left:22px;display:grid;gap:6px}.ui-more ol{margin:0 0 24px}.ui-more h2{margin-top:6px}</style><style>
+.vz{margin:6px 0 30px;display:grid;gap:12px}
+.vz-cards{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.vz-card{border:1px solid rgba(127,127,127,.35);border-radius:14px;padding:14px 12px;text-align:center;background:rgba(127,127,127,.06)}
+.vz-card b{display:block;font-size:14px;margin-top:8px}
+.vz-card small{display:block;opacity:.75;font-size:12.5px;line-height:1.4;margin-top:2px}
+.vz-cap{font-size:13px;opacity:.7;margin:-18px 0 28px!important}
+.vz-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.vz-chip{border:1px solid rgba(127,127,127,.45);border-radius:99px;padding:8px 14px;font-weight:600;font-size:14px;position:relative}
+.vz-arrow{opacity:.5}
+.vz-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;opacity:.85}
+.vz-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media (prefers-reduced-motion:reduce){.vz *{animation:none!important}}
+</style><h2>Reading the level meter</h2><style>@keyframes vzLvl{0%{width:8%}20%{width:55%}35%{width:38%}50%{width:72%}60%{width:45%}75%{width:93%}80%{width:60%}100%{width:8%}}</style><div class="vz"><div style="position:relative;height:26px;border-radius:8px;overflow:hidden;background:linear-gradient(90deg,#3a4150 0 15%,#2e9d5b 15% 80%,#d9c23a 80% 92%,#d64545 92%)"><div style="position:absolute;left:0;top:0;bottom:0;background:rgba(255,255,255,.55);animation:vzLvl 5s infinite"></div></div><div style="display:grid;grid-template-columns:15% 65% 12% 8%;font-size:12px;text-align:center;opacity:.85"><span>too quiet</span><span>good speech</span><span>loud</span><span>clip</span></div></div>
+<p>Your voice should move the meter well into the green, with loud words peaking below the red. If the noise floor (the level when you are silent) is high, there is background noise from a fan, air conditioner or electrical hum.</p>
+<h2>What the speaker tests tell you</h2>
+<ul>
+<li><b>Left and right:</b> confirms your headphones are not swapped and both sides work.</li>
+<li><b>Sweep:</b> plays from very low to very high. Most people hear roughly 20 Hz to somewhere between 15 and 20 kHz, and the top end drops with age.</li>
+<li><b>Pink noise:</b> an even sound that makes uneven speakers easy to notice.</li>
+<li><b>Phase test:</b> if the sound seems to come from inside your head or feels thin, one speaker may be wired backwards.</li>
+</ul>
+<h2>Getting a cleaner voice</h2>
+<ul><li>Stay about a hand's width from the mic for headsets and USB mics.</li><li>Speak across the mic, not straight into it, to avoid popping sounds.</li><li>Turn off noise sources and close windows before important calls.</li></ul></div><!--/more--><h2>Questions</h2>
+  <details><summary>Is my audio recorded or uploaded?</summary><p>No. Everything runs locally in your browser and no audio leaves your computer.</p></details><details><summary>Why can’t I choose my output device?</summary><p>Choosing the output device needs Chrome or Edge. Other browsers use the system default.</p></details><details><summary>The mic shows no level. What now?</summary><p>Allow microphone access, check the right input is selected, and make sure no other app is using the mic.</p></details><!--morefaq--><details><summary>What is clipping?</summary><p>Clipping happens when the signal is too loud and the top of the waveform is cut off. It sounds harsh; lower the input gain.</p></details><details><summary>Why does my Bluetooth headset sound bad on calls?</summary><p>When its microphone is in use, many Bluetooth headsets switch to a lower-quality mode. A wired headset usually sounds better.</p></details><details><summary>Can it test a webcam mic?</summary><p>Yes. Any microphone your browser can use works with the same tests.</p></details><!--/morefaq-->
   <p class="ui-note">Results are a quick check, not a lab measurement. Protect your hearing: start with low volume.</p>
 </section>
 <footer class="ui-foot">
