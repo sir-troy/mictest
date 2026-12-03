@@ -96,7 +96,7 @@ audio{width:100%;margin-top:10px}
 </head>
 <body>
 <header>
-  <h1>Sound &amp; Mic Test</h1>
+  <h1><img class="tool-logo" src="logo.svg" alt="" width="40" height="40" style="width:1.15em;height:1.15em;vertical-align:-.18em;margin-right:.35em;border-radius:22%">Sound &amp; Mic Test</h1>
   <p>Check your speakers, headset or headphones, and test any microphone: studio mic, headset boom mic, or headphone/earbud mic.</p>
 </header>
 
@@ -202,7 +202,7 @@ audio{width:100%;margin-top:10px}
 
   <div class="row" style="margin-top:14px">
     <button id="noiseMeasure" disabled>Measure noise floor (stay silent 3s)</button>
-    <button id="monitorBtn" disabled>🎧 Listen to myself (live)</button>
+    <button id="monitorBtn" disabled>Listen to myself (live)</button>
     <button id="resetPk" disabled>Reset peak / clip</button>
   </div>
   <p class="small">Only use live monitoring with headphones on, or you'll get feedback squeal.</p>
@@ -612,10 +612,10 @@ function toggleMonitor(){
     monitorEl = new Audio(); monitorEl.srcObject=stream;
     if ($('outSel').value && monitorEl.setSinkId) monitorEl.setSinkId($('outSel').value).catch(()=>{});
     monitorEl.play().catch(e=>err('Could not play monitor: '+e.message));
-    monitoring=true; b.classList.add('active'); b.textContent='🎧 Stop listening';
+    monitoring=true; b.classList.add('active'); b.textContent='Stop listening';
   } else {
     if (monitorEl){ monitorEl.pause(); monitorEl.srcObject=null; }
-    monitoring=false; b.classList.remove('active'); b.textContent='🎧 Listen to myself (live)';
+    monitoring=false; b.classList.remove('active'); b.textContent='Listen to myself (live)';
   }
 }
 $('monitorBtn').onclick = toggleMonitor;
